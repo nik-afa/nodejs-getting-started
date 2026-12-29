@@ -1,4 +1,3 @@
-throw new Error('Broken on purpose')
 const express = require('express')
 const path = require('path')
 
